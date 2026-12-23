@@ -1,27 +1,54 @@
 {
-  "meta": { "title": "Lumen — Der Marktplatz für Wissen", "description": "Expertinnen und Experten veröffentlichen Kurse in Mathematik, Physik, Musik, Persönlichkeitsentwicklung, Hypnose und Selbstbeherrschung. Einmal kaufen, für immer behalten." },
-  "nav": { "courses": "Kurse", "teach": "Lehren", "about": "Manifest", "buy": "Jetzt lernen" },
+  "meta": {
+    "title": "Lumen — Der Marktplatz für Wissen",
+    "description": "Expertinnen und Experten veröffentlichen Kurse in Mathematik, Physik, Musik, Persönlichkeitsentwicklung, Hypnose und Selbstbeherrschung. Einmal kaufen, für immer behalten."
+  },
+  "nav": {
+    "courses": "Kurse",
+    "teach": "Lehren",
+    "about": "Manifest",
+    "buy": "Jetzt lernen"
+  },
   "loader": "Wissen wird geladen",
   "hero": {
     "kicker": "Der Marktplatz für Wissen — Seit 2026",
-    "lines": ["Lehre es.", "Lerne es.", "Meistere es."],
+    "lines": [
+      "Lehre es.",
+      "Lerne es.",
+      "Meistere es."
+    ],
     "text": "Expertinnen und Experten veröffentlichen Kurse in den Disziplinen, die bestimmen, wie wir denken, fühlen und handeln. Einmal kaufen, für immer behalten.",
     "ctaLearn": "Kurs finden",
     "ctaTeach": "Dozent werden"
   },
-  "disciplines": { "math": "Mathematik", "physics": "Physik", "music": "Musik", "growth": "Persönliches Wachstum", "hypnosis": "Hypnose", "control": "Selbstbeherrschung" },
+  "disciplines": {
+    "math": "Mathematik",
+    "physics": "Physik",
+    "music": "Musik",
+    "growth": "Persönliches Wachstum",
+    "hypnosis": "Hypnose",
+    "control": "Selbstbeherrschung"
+  },
   "sides": {
     "label": "(Zwei Seiten, eine Akademie)",
     "learn": {
       "tag": "Für Lernende",
       "title": "Lerne von Menschen, die es leben.",
-      "points": ["Handverlesene Dozenten, von uns geprüft", "Einmal zahlen — lebenslanger Zugang", "14 Tage Geld-zurück-Garantie"],
+      "points": [
+        "Handverlesene Dozenten, von uns geprüft",
+        "Einmal zahlen — lebenslanger Zugang",
+        "14 Tage Geld-zurück-Garantie"
+      ],
       "cta": "Kurse ansehen"
     },
     "teach": {
       "tag": "Für Dozenten",
       "title": "Mach aus Wissen Einkommen.",
-      "points": ["80 % jedes Verkaufs gehören dir", "Hosting, Zahlungen und MwSt. übernehmen wir", "Automatische Auszahlungen über Stripe"],
+      "points": [
+        "80 % jedes Verkaufs gehören dir",
+        "Hosting, Zahlungen und MwSt. übernehmen wir",
+        "Automatische Auszahlungen über Stripe"
+      ],
       "cta": "Jetzt lehren"
     }
   },
@@ -39,23 +66,176 @@
     "lessons": "{count} Lektionen",
     "buy": "Kaufen",
     "items": {
-      "calculus": { "t": "Analysis endlich verständlich", "d": "Grenzwerte, Ableitungen, Integrale — so erklärt, dass es klick macht." },
-      "quantum":  { "t": "Quantenphysik ohne Angst", "d": "Vom Doppelspalt bis Schrödinger. Erst Intuition, dann Mathematik." },
-      "harmony":  { "t": "Harmonielehre & Gehörbildung", "d": "Akkorde hören, Progressionen verstehen, eigene schreiben." },
-      "habits":   { "t": "Gewohnheiten, die bleiben", "d": "Ein praktisches System für Fokus, Energie und Beständigkeit." },
-      "hypnosis": { "t": "Grundlagen der Hypnose", "d": "Wissenschaft und Praxis von Trance, Suggestion und Entspannung." },
-      "calm":     { "t": "Ruhe unter Druck", "d": "Impulse, Stress und Aufmerksamkeit meistern — auf Abruf." },
-      "piano":    { "t": "Klavier von null", "d": "Noten lesen, beidhändig spielen, erste Stücke vortragen." },
-      "geometry": { "t": "Die Schönheit der Geometrie", "d": "Von Euklid bis zu Fraktalen. Beweise, die man sieht." }
+      "calculus": {
+        "t": "Analysis endlich verständlich",
+        "d": "Grenzwerte, Ableitungen, Integrale — so erklärt, dass es klick macht.",
+        "long": "Analysis ist die Sprache der Veränderung. In diesem Kurs baust du sie von Grund auf neu auf — Grenzwerte, Ableitungen und Integrale — mit Bildern, Intuition und echten Aufgaben, bis die Formeln selbstverständlich wirken statt auswendig gelernt.",
+        "learn": [
+          "Grenzwerte und Stetigkeit anschaulich verstehen",
+          "Jede Funktion sicher ableiten",
+          "Integrieren und Fläche sowie Akkumulation deuten",
+          "Analysis auf Bewegung, Wachstum und Optimierung anwenden"
+        ],
+        "modules": [
+          "Funktionen und Grenzwerte",
+          "Die Ableitung",
+          "Ableitungsregeln",
+          "Integration",
+          "Anwendungen in der Praxis"
+        ],
+        "bio": "Mathematikerin und ausgezeichnete Dozentin. Lena hat über zehntausend Studierenden Analysis beigebracht und ist überzeugt: Niemand ist „schlecht in Mathe“ — nur schlecht unterrichtet."
+      },
+      "quantum": {
+        "t": "Quantenphysik ohne Angst",
+        "d": "Vom Doppelspalt bis Schrödinger. Erst Intuition, dann Mathematik.",
+        "long": "Quantenphysik ist seltsam, wunderschön und viel weniger beängstigend als ihr Ruf. Ausgehend von einfachen Experimenten entwickelst du ein Gespür für Superposition, Unschärfe und Verschränkung — und lernst dann die Mathematik kennen, die alles präzise macht.",
+        "learn": [
+          "Das Doppelspaltexperiment und seine Bedeutung erklären",
+          "Die Schrödinger-Gleichung lesen und anwenden",
+          "Unschärfe, Spin und Verschränkung verstehen",
+          "Erkennen, wie Quantenideen Laser, Chips und MRT antreiben"
+        ],
+        "modules": [
+          "Licht, Teilchen und Wellen",
+          "Die Wellenfunktion",
+          "Die Schrödinger-Gleichung",
+          "Spin und Verschränkung",
+          "Quantentechnologie heute"
+        ],
+        "bio": "Theoretischer Physiker und Professor. Jonas forscht zu Quanteninformation und ist bekannt dafür, abstrakte Ideen in klare, einprägsame Bilder zu verwandeln."
+      },
+      "harmony": {
+        "t": "Harmonielehre & Gehörbildung",
+        "d": "Akkorde hören, Progressionen verstehen, eigene schreiben.",
+        "long": "Hör, was in der Musik passiert, die du liebst. Dieser Kurs verbindet Theorie mit deinem Gehör: Du lernst, warum Akkorde so wirken, wie Progressionen Spannung und Auflösung erzeugen — und wie du eigene schreibst.",
+        "learn": [
+          "Intervalle und Akkorde nach Gehör erkennen",
+          "Tonarten, Skalen und Funktionsharmonik verstehen",
+          "Progressionen in echten Songs analysieren",
+          "Eigene Melodien komponieren und harmonisieren"
+        ],
+        "modules": [
+          "Intervalle und Skalen",
+          "Dreiklänge und Septakkorde",
+          "Funktionsharmonik",
+          "Gehörbildung in der Praxis",
+          "Eigene Progressionen schreiben"
+        ],
+        "bio": "Komponistin, Pianistin und Dozentin am Konservatorium. Mira schreibt für Film und Theater und hat die Gabe, Theorie wie Musik klingen zu lassen."
+      },
+      "habits": {
+        "t": "Gewohnheiten, die bleiben",
+        "d": "Ein praktisches System für Fokus, Energie und Beständigkeit.",
+        "long": "Motivation verfliegt, Systeme bleiben. Du entwirfst dein persönliches System für Fokus, Energie und Beständigkeit — kleine, realistische Gewohnheiten, die sich zu echter Veränderung summieren, ganz ohne Willenskraft-Marathons.",
+        "learn": [
+          "Gewohnheiten entwerfen, die schlechte Tage überstehen",
+          "Ein wöchentliches Fokus- und Review-Ritual aufbauen",
+          "Energie statt nur Zeit managen",
+          "Unerwünschte Gewohnheiten ohne Schuldgefühle ablegen"
+        ],
+        "modules": [
+          "Wie Gewohnheiten wirklich funktionieren",
+          "Die eigene Umgebung gestalten",
+          "Fokus und Deep Work",
+          "Energie, Schlaf und Erholung",
+          "Dein persönliches Betriebssystem"
+        ],
+        "bio": "Coach und Verhaltenswissenschaftler. Daniel hilft Gründern und Teams, Routinen aufzubauen, die halten — und lebt alles, was er lehrt."
+      },
+      "hypnosis": {
+        "t": "Grundlagen der Hypnose",
+        "d": "Wissenschaft und Praxis von Trance, Suggestion und Entspannung.",
+        "long": "Hypnose ist weder Magie noch Gedankenkontrolle — sondern fokussierte Aufmerksamkeit und Suggestion, gestützt durch Forschung. Lerne, wie Trance funktioniert, übe sichere Induktionen und nutze Selbsthypnose für Entspannung und Veränderung.",
+        "learn": [
+          "Die Wissenschaft von Trance und Suggestion verstehen",
+          "Sichere, ethische Induktionen anleiten",
+          "Selbsthypnose für Entspannung und Schlaf nutzen",
+          "Suggestion für Gewohnheiten und Selbstvertrauen einsetzen"
+        ],
+        "modules": [
+          "Was Hypnose ist — und was nicht",
+          "Der hypnotische Zustand",
+          "Induktionen und Vertiefungen",
+          "Selbsthypnose",
+          "Ethik und Praxis"
+        ],
+        "bio": "Klinische Psychologin und zertifizierte Hypnotherapeutin. Elif verbindet Forschung mit fünfzehn Jahren Praxis und lehrt mit ruhiger Präzision."
+      },
+      "calm": {
+        "t": "Ruhe unter Druck",
+        "d": "Impulse, Stress und Aufmerksamkeit meistern — auf Abruf.",
+        "long": "Druck ist unvermeidlich, Panik ist optional. Trainiere die Fähigkeiten hinter Selbstbeherrschung — Atem, Aufmerksamkeit und Umdeutung —, um klar und ruhig zu bleiben, wenn es darauf ankommt.",
+        "learn": [
+          "Das Nervensystem in unter zwei Minuten beruhigen",
+          "Impulsive Reaktionen bemerken und anhalten",
+          "Aufmerksamkeit wie einen Muskel trainieren",
+          "In Konflikten und entscheidenden Momenten gelassen bleiben"
+        ],
+        "modules": [
+          "Die Physiologie von Stress",
+          "Der Atem als Fernbedienung",
+          "Aufmerksamkeitstraining",
+          "Umdeutung und innerer Dialog",
+          "Gelassenheit unter Druck"
+        ],
+        "bio": "Ehemaliger Leistungssportler und Mental-Coach. Tom trainiert Athleten, Chirurgen und Führungskräfte darin, ruhig zu bleiben, wenn alles auf dem Spiel steht."
+      },
+      "piano": {
+        "t": "Klavier von null",
+        "d": "Noten lesen, beidhändig spielen, erste Stücke vortragen.",
+        "long": "Noch nie ein Klavier berührt? Perfekt. Schritt für Schritt lernst du Noten lesen, beide Hände koordinieren und echte Stücke spielen — von einfachen Melodien bis zu deinem ersten kleinen Vorspiel.",
+        "learn": [
+          "Noten flüssig lesen",
+          "Mit beiden Händen unabhängig spielen",
+          "Grundakkorde und Begleitung beherrschen",
+          "Ganze Stücke mit Ausdruck vortragen"
+        ],
+        "modules": [
+          "Die Tastatur und Haltung",
+          "Noten und Rhythmus lesen",
+          "Beide Hände zusammen",
+          "Akkorde und Begleitung",
+          "Dein erstes Vorspiel"
+        ],
+        "bio": "Konzertpianistin und geduldige Lehrerin. Anna hat Hunderte erwachsene Anfänger zu ihrem ersten Auftritt begleitet."
+      },
+      "geometry": {
+        "t": "Die Schönheit der Geometrie",
+        "d": "Von Euklid bis zu Fraktalen. Beweise, die man sieht.",
+        "long": "Geometrie ist Mathematik, die man sehen kann. Von Euklids Axiomen bis zum unendlichen Detail der Fraktale entdeckst du Beweise, die sich wie Zeichnungen entfalten, und Muster in Natur und Kunst.",
+        "learn": [
+          "Klassische Sätze konstruieren und beweisen",
+          "Symmetrie und Abbildungen verstehen",
+          "Den Goldenen Schnitt und Spiralen erkunden",
+          "Fraktale und Selbstähnlichkeit entdecken"
+        ],
+        "modules": [
+          "Punkte, Geraden und Axiome",
+          "Dreiecke und Kreise",
+          "Symmetrie und Abbildungen",
+          "Der Goldene Schnitt",
+          "Fraktale"
+        ],
+        "bio": "Mathematiker und bildender Künstler. Lukas zeichnet die Beweise, die er lehrt, und hat geometrische Kunst in ganz Europa ausgestellt."
+      }
     }
   },
   "steps": {
     "label": "(Für Dozenten)",
     "title": "Von der Idee zum Einkommen in drei Schritten.",
     "items": [
-      { "t": "Bewerben", "d": "Erzähl uns, was du lehrst. Wir antworten innerhalb von 48 Stunden." },
-      { "t": "Veröffentlichen", "d": "Lade deine Lektionen hoch — wir helfen bei Struktur, Video und Preis." },
-      { "t": "Geld verdienen", "d": "Jeder Verkauf landet auf deinem Stripe-Konto. 80 % gehören dir." }
+      {
+        "t": "Bewerben",
+        "d": "Erzähl uns, was du lehrst. Wir antworten innerhalb von 48 Stunden."
+      },
+      {
+        "t": "Veröffentlichen",
+        "d": "Lade deine Lektionen hoch — wir helfen bei Struktur, Video und Preis."
+      },
+      {
+        "t": "Geld verdienen",
+        "d": "Jeder Verkauf landet auf deinem Stripe-Konto. 80 % gehören dir."
+      }
     ]
   },
   "earn": {
@@ -80,12 +260,59 @@
   },
   "why": {
     "label": "(In Zahlen)",
-    "a": { "n": "80%", "t": "Für Dozenten", "d": "Der fairste Anteil im Online-Lernen." },
-    "b": { "n": "∞", "t": "Lebenslanger Zugang", "d": "Lernende zahlen einmal und behalten jeden Kurs." },
-    "c": { "n": "14", "t": "Tage Garantie", "d": "Nichts für dich? Volle Erstattung." }
+    "a": {
+      "n": "80%",
+      "t": "Für Dozenten",
+      "d": "Der fairste Anteil im Online-Lernen."
+    },
+    "b": {
+      "n": "∞",
+      "t": "Lebenslanger Zugang",
+      "d": "Lernende zahlen einmal und behalten jeden Kurs."
+    },
+    "c": {
+      "n": "14",
+      "t": "Tage Garantie",
+      "d": "Nichts für dich? Volle Erstattung."
+    }
   },
-  "cta": { "title": "Auf welcher Seite stehst du?", "learn": "Ich will lernen", "teach": "Ich will lehren" },
-  "success": { "title": "Vielen Dank!", "text": "Deine Zahlung ist eingegangen. Die Zugangsdaten kommen in Kürze per E-Mail.", "teachTitle": "Willkommen an Bord!", "teachText": "Dein Auszahlungskonto ist eingerichtet. Wir melden uns wegen deines ersten Kurses.", "demo": "Demo-Modus: Es wurde keine echte Zahlung ausgeführt.", "back": "Zurück zu Lumen" },
-  "footer": { "rights": "Alle Rechte vorbehalten.", "imprint": "Impressum", "privacy": "Datenschutz", "terms": "AGB" },
-  "error": "Etwas ist schiefgelaufen. Bitte versuche es erneut."
+  "cta": {
+    "title": "Auf welcher Seite stehst du?",
+    "learn": "Ich will lernen",
+    "teach": "Ich will lehren"
+  },
+  "success": {
+    "title": "Vielen Dank!",
+    "text": "Deine Zahlung ist eingegangen. Die Zugangsdaten kommen in Kürze per E-Mail.",
+    "teachTitle": "Willkommen an Bord!",
+    "teachText": "Dein Auszahlungskonto ist eingerichtet. Wir melden uns wegen deines ersten Kurses.",
+    "demo": "Demo-Modus: Es wurde keine echte Zahlung ausgeführt.",
+    "back": "Zurück zu Lumen"
+  },
+  "footer": {
+    "rights": "Alle Rechte vorbehalten.",
+    "imprint": "Impressum",
+    "privacy": "Datenschutz",
+    "terms": "AGB"
+  },
+  "error": "Etwas ist schiefgelaufen. Bitte versuche es erneut.",
+  "course": {
+    "back": "Alle Kurse",
+    "about": "Über den Kurs",
+    "learn": "Was du lernst",
+    "curriculum": "Lehrplan",
+    "module": "Modul {n}",
+    "instructor": "Deine Lehrperson",
+    "more": "Mehr in {discipline}",
+    "allIn": "Alle Kurse: {discipline}",
+    "includes": "Enthalten",
+    "inc": [
+      "{count} Videolektionen",
+      "Lebenslanger Zugang",
+      "Übungen und Arbeitsbuch",
+      "Teilnahmezertifikat",
+      "14 Tage Geld-zurück-Garantie"
+    ],
+    "rating": "Bewertung {rating}"
+  }
 }

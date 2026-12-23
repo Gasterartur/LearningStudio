@@ -1,12 +1,17 @@
 'use client';
 import { useEffect } from 'react';
+import { usePathname } from 'next/navigation';
 import Lenis from 'lenis';
 import 'lenis/dist/lenis.css';
 
 // Global motion layer: smooth scroll, custom cursor, reveals, parallax,
 // scroll-linked manifesto highlight and velocity-driven marquee.
 export default function Experience() {
+  const pathname = usePathname();
   useEffect(() => {
+    // Pages without the preloader show their intro animations immediately.
+    if (!document.querySelector('.loader')) document.documentElement.classList.add('skip', 'ready');
+
     const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
     const fine = matchMedia('(pointer: fine)').matches;
     const cleanups = [];
@@ -57,7 +62,7 @@ export default function Experience() {
       const v = scrollY - last; last = scrollY;
       speed += ((v >= 0 ? 1 : -1) * (1 + Math.min(Math.abs(v) * 0.15, 6)) - speed) * 0.08;
       if (track) {
-        x -= speed * 0.9;
+        x -= speed * (track.matches(':hover') ? 0.15 : 0.9);
         const half = track.scrollWidth / 2;
         if (x <= -half) x += half; if (x > 0) x -= half;
         track.style.transform = `translate3d(${x}px,0,0)`;
@@ -75,7 +80,7 @@ export default function Experience() {
     cleanups.push(() => cancelAnimationFrame(raf));
 
     return () => cleanups.forEach(f => f());
-  }, []);
+  }, [pathname]);
 
   return <div className="cursor" aria-hidden="true" />;
 }

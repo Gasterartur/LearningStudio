@@ -1,27 +1,54 @@
 {
-  "meta": { "title": "Lumen — The marketplace for knowledge", "description": "Experts publish courses in mathematics, physics, music, personal growth, hypnosis and self-control. Learners buy once and keep them forever." },
-  "nav": { "courses": "Courses", "teach": "Teach", "about": "Manifesto", "buy": "Start learning" },
+  "meta": {
+    "title": "Lumen — The marketplace for knowledge",
+    "description": "Experts publish courses in mathematics, physics, music, personal growth, hypnosis and self-control. Learners buy once and keep them forever."
+  },
+  "nav": {
+    "courses": "Courses",
+    "teach": "Teach",
+    "about": "Manifesto",
+    "buy": "Start learning"
+  },
   "loader": "Loading knowledge",
   "hero": {
     "kicker": "The marketplace for knowledge — Est. 2026",
-    "lines": ["Teach it.", "Learn it.", "Master it."],
+    "lines": [
+      "Teach it.",
+      "Learn it.",
+      "Master it."
+    ],
     "text": "Experts publish courses in the disciplines that shape how we think, feel and perform. Learners buy once and keep them forever.",
     "ctaLearn": "Find a course",
     "ctaTeach": "Become an instructor"
   },
-  "disciplines": { "math": "Mathematics", "physics": "Physics", "music": "Music", "growth": "Personal growth", "hypnosis": "Hypnosis", "control": "Self-control" },
+  "disciplines": {
+    "math": "Mathematics",
+    "physics": "Physics",
+    "music": "Music",
+    "growth": "Personal growth",
+    "hypnosis": "Hypnosis",
+    "control": "Self-control"
+  },
   "sides": {
     "label": "(Two sides, one academy)",
     "learn": {
       "tag": "For learners",
       "title": "Learn from people who live it.",
-      "points": ["Hand-picked instructors, reviewed by us", "Pay once — lifetime access", "14-day money-back guarantee"],
+      "points": [
+        "Hand-picked instructors, reviewed by us",
+        "Pay once — lifetime access",
+        "14-day money-back guarantee"
+      ],
       "cta": "Browse courses"
     },
     "teach": {
       "tag": "For instructors",
       "title": "Turn your knowledge into income.",
-      "points": ["Keep 80% of every sale", "We handle hosting, payments and VAT", "Automatic payouts via Stripe"],
+      "points": [
+        "Keep 80% of every sale",
+        "We handle hosting, payments and VAT",
+        "Automatic payouts via Stripe"
+      ],
       "cta": "Start teaching"
     }
   },
@@ -39,23 +66,176 @@
     "lessons": "{count} lessons",
     "buy": "Buy",
     "items": {
-      "calculus": { "t": "Calculus, finally clear", "d": "Limits, derivatives, integrals — taught so it finally clicks." },
-      "quantum":  { "t": "Quantum physics without fear", "d": "From the double slit to Schrödinger. Intuition first, math second." },
-      "harmony":  { "t": "Harmony & ear training", "d": "Hear chords, understand progressions, write your own." },
-      "habits":   { "t": "Habits that stick", "d": "A practical system for focus, energy and consistency." },
-      "hypnosis": { "t": "Foundations of hypnosis", "d": "The science and practice of trance, suggestion and relaxation." },
-      "calm":     { "t": "Calm under pressure", "d": "Master impulses, stress and attention — on demand." },
-      "piano":    { "t": "Piano from zero", "d": "Read notes, play with both hands, perform your first pieces." },
-      "geometry": { "t": "The beauty of geometry", "d": "Euclid to fractals. Proofs you can see." }
+      "calculus": {
+        "t": "Calculus, finally clear",
+        "d": "Limits, derivatives, integrals — taught so it finally clicks.",
+        "long": "Calculus is the language of change. In this course you rebuild it from scratch — limits, derivatives and integrals — through pictures, intuition and real problems, until the formulas feel obvious rather than memorised.",
+        "learn": [
+          "Understand limits and continuity visually",
+          "Differentiate any function with confidence",
+          "Integrate and interpret area and accumulation",
+          "Apply calculus to motion, growth and optimisation"
+        ],
+        "modules": [
+          "Functions and limits",
+          "The derivative",
+          "Rules of differentiation",
+          "Integration",
+          "Applications in the real world"
+        ],
+        "bio": "Mathematician and award-winning lecturer. Lena has taught calculus to more than ten thousand students and believes nobody is 'bad at maths' — only badly taught."
+      },
+      "quantum": {
+        "t": "Quantum physics without fear",
+        "d": "From the double slit to Schrödinger. Intuition first, math second.",
+        "long": "Quantum physics is strange, beautiful and far less scary than its reputation. Starting from simple experiments, you build an intuition for superposition, uncertainty and entanglement — then meet the mathematics that makes it precise.",
+        "learn": [
+          "Explain the double-slit experiment and what it means",
+          "Read and use the Schrödinger equation",
+          "Understand uncertainty, spin and entanglement",
+          "See how quantum ideas power lasers, chips and MRI"
+        ],
+        "modules": [
+          "Light, particles and waves",
+          "The wave function",
+          "The Schrödinger equation",
+          "Spin and entanglement",
+          "Quantum technology today"
+        ],
+        "bio": "Theoretical physicist and professor. Jonas researches quantum information and is known for turning abstract ideas into clear, memorable pictures."
+      },
+      "harmony": {
+        "t": "Harmony & ear training",
+        "d": "Hear chords, understand progressions, write your own.",
+        "long": "Hear what is happening in the music you love. This course connects theory with your ears: you learn why chords feel the way they do, how progressions create tension and release, and how to write your own.",
+        "learn": [
+          "Recognise intervals and chords by ear",
+          "Understand keys, scales and functional harmony",
+          "Analyse progressions in real songs",
+          "Compose and harmonise your own melodies"
+        ],
+        "modules": [
+          "Intervals and scales",
+          "Triads and seventh chords",
+          "Functional harmony",
+          "Ear training in practice",
+          "Writing your own progressions"
+        ],
+        "bio": "Composer, pianist and conservatory teacher. Mira writes for film and theatre and has a gift for making theory sound like music."
+      },
+      "habits": {
+        "t": "Habits that stick",
+        "d": "A practical system for focus, energy and consistency.",
+        "long": "Motivation fades, systems stay. You design a personal system for focus, energy and consistency — small, realistic habits that compound into real change, without willpower marathons.",
+        "learn": [
+          "Design habits that survive bad days",
+          "Build a weekly focus and review ritual",
+          "Manage energy instead of just time",
+          "Break unwanted habits without guilt"
+        ],
+        "modules": [
+          "How habits really work",
+          "Designing your environment",
+          "Focus and deep work",
+          "Energy, sleep and recovery",
+          "Your personal operating system"
+        ],
+        "bio": "Coach and behavioural scientist. Daniel helps founders and teams build routines that last — and practises everything he teaches."
+      },
+      "hypnosis": {
+        "t": "Foundations of hypnosis",
+        "d": "The science and practice of trance, suggestion and relaxation.",
+        "long": "Hypnosis is neither magic nor mind control — it is focused attention and suggestion, backed by research. Learn how trance works, practise safe inductions and use self-hypnosis for relaxation and change.",
+        "learn": [
+          "Understand the science of trance and suggestion",
+          "Guide safe, ethical inductions",
+          "Use self-hypnosis for relaxation and sleep",
+          "Apply suggestion to habits and confidence"
+        ],
+        "modules": [
+          "What hypnosis is — and isn't",
+          "The hypnotic state",
+          "Inductions and deepeners",
+          "Self-hypnosis",
+          "Ethics and practical use"
+        ],
+        "bio": "Clinical psychologist and certified hypnotherapist. Elif combines research with fifteen years of practice and teaches with calm precision."
+      },
+      "calm": {
+        "t": "Calm under pressure",
+        "d": "Master impulses, stress and attention — on demand.",
+        "long": "Pressure is unavoidable; panic is optional. Train the skills behind self-control — breath, attention and reframing — so you can stay clear and steady when it matters most.",
+        "learn": [
+          "Calm your nervous system in under two minutes",
+          "Notice and pause impulsive reactions",
+          "Train attention like a muscle",
+          "Stay composed in conflict and high-stakes moments"
+        ],
+        "modules": [
+          "The physiology of stress",
+          "Breath as a remote control",
+          "Attention training",
+          "Reframing and self-talk",
+          "Composure under pressure"
+        ],
+        "bio": "Former competitive athlete and mental performance coach. Tom trains athletes, surgeons and managers to stay calm when everything is on the line."
+      },
+      "piano": {
+        "t": "Piano from zero",
+        "d": "Read notes, play with both hands, perform your first pieces.",
+        "long": "Never touched a piano? Perfect. Step by step you learn to read notes, coordinate both hands and play real pieces — from simple melodies to your first small recital.",
+        "learn": [
+          "Read sheet music fluently",
+          "Play with both hands independently",
+          "Master basic chords and accompaniment",
+          "Perform complete pieces with expression"
+        ],
+        "modules": [
+          "The keyboard and posture",
+          "Reading notes and rhythm",
+          "Two hands together",
+          "Chords and accompaniment",
+          "Your first recital"
+        ],
+        "bio": "Concert pianist and patient teacher. Anna has guided hundreds of adult beginners to their first performance."
+      },
+      "geometry": {
+        "t": "The beauty of geometry",
+        "d": "Euclid to fractals. Proofs you can see.",
+        "long": "Geometry is mathematics you can see. From Euclid's axioms to the endless detail of fractals, discover proofs that unfold like drawings and patterns hidden in nature and art.",
+        "learn": [
+          "Construct and prove classic theorems",
+          "Understand symmetry and transformations",
+          "Explore the golden ratio and spirals",
+          "Discover fractals and self-similarity"
+        ],
+        "modules": [
+          "Points, lines and axioms",
+          "Triangles and circles",
+          "Symmetry and transformations",
+          "The golden ratio",
+          "Fractals"
+        ],
+        "bio": "Mathematician and visual artist. Lukas draws the proofs he teaches and has exhibited geometric art across Europe."
+      }
     }
   },
   "steps": {
     "label": "(For instructors)",
     "title": "From idea to income in three steps.",
     "items": [
-      { "t": "Apply", "d": "Tell us what you teach. We reply within 48 hours." },
-      { "t": "Publish", "d": "Upload your lessons — we help with structure, video and pricing." },
-      { "t": "Get paid", "d": "Every sale lands in your Stripe account. 80% is yours." }
+      {
+        "t": "Apply",
+        "d": "Tell us what you teach. We reply within 48 hours."
+      },
+      {
+        "t": "Publish",
+        "d": "Upload your lessons — we help with structure, video and pricing."
+      },
+      {
+        "t": "Get paid",
+        "d": "Every sale lands in your Stripe account. 80% is yours."
+      }
     ]
   },
   "earn": {
@@ -80,12 +260,59 @@
   },
   "why": {
     "label": "(In numbers)",
-    "a": { "n": "80%", "t": "For instructors", "d": "The fairest share in online education." },
-    "b": { "n": "∞", "t": "Lifetime access", "d": "Learners pay once and keep every course." },
-    "c": { "n": "14", "t": "Days guarantee", "d": "Not for you? Full refund, no questions." }
+    "a": {
+      "n": "80%",
+      "t": "For instructors",
+      "d": "The fairest share in online education."
+    },
+    "b": {
+      "n": "∞",
+      "t": "Lifetime access",
+      "d": "Learners pay once and keep every course."
+    },
+    "c": {
+      "n": "14",
+      "t": "Days guarantee",
+      "d": "Not for you? Full refund, no questions."
+    }
   },
-  "cta": { "title": "Which side are you on?", "learn": "I want to learn", "teach": "I want to teach" },
-  "success": { "title": "Thank you!", "text": "Your payment was received. Access details are on their way to your inbox.", "teachTitle": "Welcome aboard!", "teachText": "Your payout account is set up. We'll be in touch about your first course.", "demo": "Demo mode: no real payment was made.", "back": "Back to Lumen" },
-  "footer": { "rights": "All rights reserved.", "imprint": "Imprint", "privacy": "Privacy", "terms": "Terms" },
-  "error": "Something went wrong. Please try again."
+  "cta": {
+    "title": "Which side are you on?",
+    "learn": "I want to learn",
+    "teach": "I want to teach"
+  },
+  "success": {
+    "title": "Thank you!",
+    "text": "Your payment was received. Access details are on their way to your inbox.",
+    "teachTitle": "Welcome aboard!",
+    "teachText": "Your payout account is set up. We'll be in touch about your first course.",
+    "demo": "Demo mode: no real payment was made.",
+    "back": "Back to Lumen"
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "imprint": "Imprint",
+    "privacy": "Privacy",
+    "terms": "Terms"
+  },
+  "error": "Something went wrong. Please try again.",
+  "course": {
+    "back": "All courses",
+    "about": "About the course",
+    "learn": "What you'll learn",
+    "curriculum": "Curriculum",
+    "module": "Module {n}",
+    "instructor": "Your instructor",
+    "more": "More in {discipline}",
+    "allIn": "All {discipline} courses",
+    "includes": "Included",
+    "inc": [
+      "{count} video lessons",
+      "Lifetime access",
+      "Exercises and workbook",
+      "Certificate of completion",
+      "14-day money-back guarantee"
+    ],
+    "rating": "{rating} rating"
+  }
 }

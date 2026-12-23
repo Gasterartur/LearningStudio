@@ -1,5 +1,6 @@
 'use client';
-import { useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
+import { Link } from '@/i18n/routing';
 import { useLocale, useTranslations } from 'next-intl';
 import CheckoutButton from './CheckoutButton';
 
@@ -12,6 +13,24 @@ export default function CourseList({ courses, disciplines }) {
   const [filter, setFilter] = useState('all');
   const [active, setActive] = useState(null);
   const prev = useRef(null);
+
+  // Filter from ?d=<discipline> (links from course pages) and from the
+  // discipline marquee (<a data-filter>), which also scrolls here via #courses.
+  useEffect(() => {
+    const valid = id => disciplines.some(d => d.id === id);
+    const q = new URLSearchParams(location.search).get('d');
+    if (valid(q)) {
+      setFilter(q);
+      history.replaceState(null, '', location.pathname + location.hash);
+      requestAnimationFrame(() => document.getElementById('courses')?.scrollIntoView());
+    }
+    const onClick = e => {
+      const a = e.target.closest('[data-filter]');
+      if (a && valid(a.dataset.filter)) setFilter(a.dataset.filter);
+    };
+    document.addEventListener('click', onClick);
+    return () => document.removeEventListener('click', onClick);
+  }, [disciplines]);
 
   const move = e => {
     if (prev.current) prev.current.style.transform = `translate(${e.clientX}px,${e.clientY}px)`;
@@ -34,7 +53,7 @@ export default function CourseList({ courses, disciplines }) {
             <span className="cnum">{String(i + 1).padStart(2, '0')}</span>
             <div>
               <span className="ctag">{t(`disciplines.${c.d}`)}</span>
-              <h3 className="cname">{t(`courses.items.${c.id}.t`)}</h3>
+              <h3 className="cname"><Link href={`/courses/${c.id}`} className="crow-link">{t(`courses.items.${c.id}.t`)}</Link></h3>
               <span className="cby">{t('courses.by', { name: c.by })}</span>
             </div>
             <p className="cdesc">

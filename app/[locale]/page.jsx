@@ -6,7 +6,7 @@ import HeroArt from '@/components/HeroArt';
 import CourseList from '@/components/CourseList';
 import Earnings from '@/components/Earnings';
 import ApplyForm from '@/components/ApplyForm';
-import LocaleSwitcher from '@/components/LocaleSwitcher';
+import { SiteHeader, SiteFooter } from '@/components/SiteChrome';
 import Preloader from '@/components/Preloader';
 
 export default function Home({ params }) {
@@ -22,18 +22,7 @@ export default function Home({ params }) {
     <>
       <Preloader label={t('loader')} />
 
-      <header className="nav">
-        <a className="logo" href="#top">Lumen<sup>®</sup></a>
-        <nav>
-          <a href="#courses">{t('nav.courses')}</a>
-          <a href="#teach">{t('nav.teach')}</a>
-          <a href="#manifesto">{t('nav.about')}</a>
-        </nav>
-        <div className="nav-r">
-          <LocaleSwitcher />
-          <a className="pill dark" href="#courses"><span>{t('nav.buy')}</span><i>→</i></a>
-        </div>
-      </header>
+      <SiteHeader />
 
       <main id="top">
         <section className="hero">
@@ -60,7 +49,9 @@ export default function Home({ params }) {
         <div className="marquee">
           <div className="track">
             {strip.map((d, i) => (
-              <span key={i}>{t(`disciplines.${d.id}`)}<i>{d.sym}</i></span>
+              <a key={i} href="#courses" data-filter={d.id} tabIndex={i < DISCIPLINES.length ? 0 : -1}>
+                {t(`disciplines.${d.id}`)}<i>{d.sym}</i>
+              </a>
             ))}
           </div>
         </div>
@@ -136,20 +127,7 @@ export default function Home({ params }) {
         </section>
       </main>
 
-      <footer className="foot">
-        <div className="foot-cta" data-reveal>
-          <h2>{t('cta.title')}</h2>
-          <div className="row">
-            <a className="pill acc" href="#courses"><span>{t('cta.learn')}</span><i>↑</i></a>
-            <a className="pill light" href="#apply"><span>{t('cta.teach')}</span><i>↑</i></a>
-          </div>
-        </div>
-        <div className="wordmark" aria-hidden="true">Lumen</div>
-        <div className="foot-row">
-          <span>© {new Date().getFullYear()} Lumen. {t('footer.rights')}</span>
-          <span>{t('footer.imprint')} · {t('footer.privacy')} · {t('footer.terms')}</span>
-        </div>
-      </footer>
+      <SiteFooter />
     </>
   );
 }
