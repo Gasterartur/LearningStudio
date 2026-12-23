@@ -39,7 +39,8 @@ export default function Experience() {
     cleanups.push(() => removeEventListener('mousemove', onMove));
     const onOver = e => {
       if (!dot) return;
-      const t = e.target.closest('a,button,[data-cursor]');
+      // Menu (.nav) keeps the plain dot; elsewhere interactive elements enlarge it.
+      const t = e.target.closest('.nav') ? null : e.target.closest('a,button,[data-cursor]');
       dot.classList.toggle('big', !!t);
       dot.dataset.label = t?.dataset.cursor || '';
     };
