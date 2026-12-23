@@ -1,0 +1,35 @@
+{
+  "meta": { "title": "Lumen Akademie — Lerne, was zählt", "description": "Fokussierte Online-Kurse in Mathematik, Physik, Musik, Persönlichkeitsentwicklung, Hypnose und Selbstbeherrschung." },
+  "nav": { "courses": "Kurse", "about": "Warum wir", "buy": "Jetzt lernen" },
+  "hero": {
+    "kicker": "Online-Akademie · 2026",
+    "title": "Lerne die Sprache des Universums.",
+    "text": "Kurze, präzise Kurse in den Disziplinen, die bestimmen, wie du denkst, fühlst und handelst — von Gleichungen über Melodien bis zum Geist selbst.",
+    "cta": "Kurse entdecken",
+    "cta2": "So funktioniert's"
+  },
+  "disciplines": { "math": "Mathematik", "physics": "Physik", "music": "Musik", "growth": "Persönliches Wachstum", "hypnosis": "Hypnose", "control": "Selbstbeherrschung" },
+  "courses": {
+    "title": "Wähle deine Disziplin",
+    "sub": "Einmal zahlen. Lebenslanger Zugang. 14 Tage Geld-zurück-Garantie.",
+    "buy": "Jetzt kaufen",
+    "lessons": "{count} Lektionen",
+    "items": {
+      "math": "Mathematik von Grund auf: Logik, Algebra, Analysis — so erklärt, dass es endlich klick macht.",
+      "physics": "Von Newton bis zu Quantenfeldern. Echtes Verständnis statt nur Formeln.",
+      "music": "Theorie, Harmonielehre und Gehörbildung. Musik sicher lesen, hören und schreiben.",
+      "growth": "Gewohnheiten, Fokus und Klarheit. Ein praktisches System, um der zu werden, der du sein willst.",
+      "hypnosis": "Wissenschaft und Praxis von Trance, Suggestion und tiefer Entspannung.",
+      "control": "Impulse, Stress und Aufmerksamkeit meistern. Ruhig unter Druck — auf Abruf."
+    }
+  },
+  "why": {
+    "title": "Warum Lumen",
+    "a": { "t": "Kompakt", "d": "Kein Füllmaterial. Jede Lektion zählt." },
+    "b": { "t": "Lebenslanger Zugang", "d": "Einmal zahlen, in deinem Tempo lernen — für immer." },
+    "c": { "t": "Garantiert", "d": "Nichts für dich? Volle Erstattung innerhalb von 14 Tagen." }
+  },
+  "success": { "title": "Vielen Dank!", "text": "Deine Zahlung ist eingegangen. Die Zugangsdaten kommen in Kürze per E-Mail.", "demo": "Demo-Modus: Es wurde keine echte Zahlung ausgeführt.", "back": "Zurück zu den Kursen" },
+  "footer": { "rights": "Alle Rechte vorbehalten.", "imprint": "Impressum", "privacy": "Datenschutz", "terms": "AGB" },
+  "error": "Etwas ist schiefgelaufen. Bitte versuche es erneut."
+}

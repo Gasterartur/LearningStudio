@@ -1,0 +1,35 @@
+{
+  "meta": { "title": "Lumen Academy — Learn what matters", "description": "Focused online courses in mathematics, physics, music, personal growth, hypnosis and self-control." },
+  "nav": { "courses": "Courses", "about": "Why us", "buy": "Start learning" },
+  "hero": {
+    "kicker": "Online academy · 2026",
+    "title": "Learn the language of the universe.",
+    "text": "Short, sharp courses in the disciplines that shape how you think, feel and perform — from equations to melodies to the mind itself.",
+    "cta": "Explore courses",
+    "cta2": "How it works"
+  },
+  "disciplines": { "math": "Mathematics", "physics": "Physics", "music": "Music", "growth": "Personal growth", "hypnosis": "Hypnosis", "control": "Self-control" },
+  "courses": {
+    "title": "Pick your discipline",
+    "sub": "One payment. Lifetime access. 14-day money-back guarantee.",
+    "buy": "Buy now",
+    "lessons": "{count} lessons",
+    "items": {
+      "math": "Mathematics from first principles: logic, algebra, calculus — taught so it finally clicks.",
+      "physics": "From Newton to quantum fields. Build real intuition, not just formulas.",
+      "music": "Theory, harmony and ear training. Read, hear and write music with confidence.",
+      "growth": "Habits, focus and clarity. A practical system for becoming who you want to be.",
+      "hypnosis": "The science and practice of trance, suggestion and deep relaxation.",
+      "control": "Master impulses, stress and attention. Calm under pressure, on demand."
+    }
+  },
+  "why": {
+    "title": "Why Lumen",
+    "a": { "t": "Concise", "d": "No filler. Every lesson earns its minutes." },
+    "b": { "t": "Lifetime access", "d": "Pay once, learn at your pace, forever." },
+    "c": { "t": "Guaranteed", "d": "Not for you? Full refund within 14 days." }
+  },
+  "success": { "title": "Thank you!", "text": "Your payment was received. Access details are on their way to your inbox.", "demo": "Demo mode: no real payment was made.", "back": "Back to courses" },
+  "footer": { "rights": "All rights reserved.", "imprint": "Imprint", "privacy": "Privacy", "terms": "Terms" },
+  "error": "Something went wrong. Please try again."
+}
