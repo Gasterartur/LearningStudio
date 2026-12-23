@@ -41,7 +41,7 @@
       "points": [
         "Handverlesene Dozenten, von uns geprüft",
         "Einmal zahlen — lebenslanger Zugang",
-        "14 Tage Geld-zurück-Garantie"
+        "3 Stunden Rückgaberecht nach dem Kauf"
       ],
       "cta": "Kurse ansehen"
     },
@@ -63,7 +63,7 @@
   "courses": {
     "label": "(Katalog)",
     "title": "Finde deine nächste Leidenschaft",
-    "sub": "Einmal zahlen. Lebenslanger Zugang. 14 Tage Geld-zurück-Garantie.",
+    "sub": "Einmal zahlen. Lebenslanger Zugang. 3 Stunden Rückgaberecht.",
     "all": "Alle",
     "by": "von {name}",
     "students": "{count} Lernende",
@@ -280,9 +280,9 @@
       "d": "Lernende zahlen einmal und behalten jeden Kurs."
     },
     "c": {
-      "n": "14",
-      "t": "Tage Garantie",
-      "d": "Nichts für dich? Volle Erstattung."
+      "n": "3",
+      "t": "Stunden Rückgabe",
+      "d": "Falscher Kurs? Innerhalb von 3 Stunden nach dem Kauf gibt es den vollen Betrag zurück."
     }
   },
   "cta": {
@@ -320,8 +320,10 @@
       "Lebenslanger Zugang",
       "Übungen und Arbeitsbuch",
       "Teilnahmezertifikat",
-      "14 Tage Geld-zurück-Garantie"
+      "3 Stunden Rückgaberecht"
     ],
-    "rating": "Bewertung {rating}"
+    "rating": "Bewertung {rating}",
+    "waiver": "Ich verlange ausdrücklich, dass der Zugang zum Kurs sofort nach der Zahlung freigeschaltet wird, und weiß, dass mein gesetzliches Widerrufsrecht damit erlischt. Das freiwillige Rückgaberecht von Lumen innerhalb von 3 Stunden nach dem Kauf bleibt bestehen.",
+    "refundNote": "Sofortiger Zugang nach dem Kauf. Rückgabe innerhalb von 3 Stunden möglich; das gesetzliche Widerrufsrecht erlischt mit Beginn des Zugangs."
   }
 }

@@ -41,7 +41,7 @@
       "points": [
         "Hand-picked instructors, reviewed by us",
         "Pay once — lifetime access",
-        "14-day money-back guarantee"
+        "3-hour refund window after purchase"
       ],
       "cta": "Browse courses"
     },
@@ -63,7 +63,7 @@
   "courses": {
     "label": "(Catalog)",
     "title": "Find your next obsession",
-    "sub": "One payment. Lifetime access. 14-day money-back guarantee.",
+    "sub": "One payment. Lifetime access. 3-hour refund window.",
     "all": "All",
     "by": "by {name}",
     "students": "{count} learners",
@@ -280,9 +280,9 @@
       "d": "Learners pay once and keep every course."
     },
     "c": {
-      "n": "14",
-      "t": "Days guarantee",
-      "d": "Not for you? Full refund, no questions."
+      "n": "3",
+      "t": "Hours to change your mind",
+      "d": "Wrong course? Full refund within 3 hours of purchase."
     }
   },
   "cta": {
@@ -320,8 +320,10 @@
       "Lifetime access",
       "Exercises and workbook",
       "Certificate of completion",
-      "14-day money-back guarantee"
+      "3-hour refund window"
     ],
-    "rating": "{rating} rating"
+    "rating": "{rating} rating",
+    "waiver": "I expressly request that access to the course starts immediately after payment and I acknowledge that I thereby lose my statutory right of withdrawal. Lumen's voluntary refund within 3 hours of purchase still applies.",
+    "refundNote": "Instant access after purchase. Refunds within 3 hours; the statutory right of withdrawal ends once access begins."
   }
 }

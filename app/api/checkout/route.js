@@ -14,7 +14,8 @@ export async function POST(req) {
   if (!key) return Response.json({ url: `${site}/${lang}/success?demo=1` }); // demo mode
 
   const stripe = new Stripe(key);
-  const name = (lang === 'de' ? de : en).courses.items[course.id].t;
+  const msg = lang === 'de' ? de : en;
+  const name = msg.courses.items[course.id].t;
 
   // Marketplace split (Stripe Connect, destination charge):
   // learner pays the platform, Stripe forwards (price - fee) to the instructor's account.
@@ -32,7 +33,14 @@ export async function POST(req) {
       quantity: 1,
       price_data: { currency: 'eur', unit_amount: course.price, product_data: { name, description: course.by } }
     }],
-    metadata: { courseId: course.id },
+    // Digital content (§ 356 Abs. 5 BGB): the buyer must actively agree to
+    // immediate access and acknowledge losing the 14-day statutory withdrawal
+    // right. Stripe shows a required checkbox with this text and records it in
+    // session.consent.terms_of_service. Needs a Terms of Service URL in
+    // Stripe Dashboard → Settings → Public details.
+    consent_collection: { terms_of_service: 'required' },
+    custom_text: { terms_of_service_acceptance: { message: msg.course.waiver } },
+    metadata: { courseId: course.id, waiver: 'immediate-access-withdrawal-waived' },
     ...split,
     success_url: `${site}/${lang}/success`,
     cancel_url: `${site}/${lang}#courses`

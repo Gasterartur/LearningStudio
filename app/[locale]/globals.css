@@ -308,6 +308,7 @@ h2{font:400 clamp(44px,7vw,120px)/.92 var(--serif);letter-spacing:-.03em}
 .c-card ul{list-style:none;display:grid;gap:10px;font-size:15px}
 .c-card li::before{content:"✓  ";color:var(--acc)}
 .c-card .cbuy{align-items:stretch}.c-card .pill{justify-content:space-between}
+.c-note{font-size:12px;line-height:1.5;color:var(--mut)}
 
 .c-related{border-top:1px solid var(--line)}
 .c-rel-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:40px}

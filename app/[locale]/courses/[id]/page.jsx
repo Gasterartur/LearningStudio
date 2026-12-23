@@ -108,6 +108,7 @@ export default function CoursePage({ params }) {
               <span className="label">{t('course.includes')}</span>
               <ul>{inc.map((x, i) => <li key={i}>{x.replace('{count}', c.lessons)}</li>)}</ul>
               <CheckoutButton courseId={c.id} />
+              <small className="c-note">{t('course.refundNote')}</small>
             </div>
           </aside>
         </section>
