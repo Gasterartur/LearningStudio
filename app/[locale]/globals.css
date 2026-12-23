@@ -78,7 +78,7 @@ html.ready .pop{animation:pop .7s var(--out) both}
 @keyframes pop{from{opacity:0;transform:translateY(14px) scale(.4)}to{opacity:1;transform:none}}
 
 /* marquee */
-.marquee{background:var(--ink);color:var(--paper);overflow:hidden;padding:26px 0;transform:rotate(-1.2deg) scale(1.03);margin:30px 0 40px}
+.marquee{background:var(--ink);color:var(--paper);overflow:hidden;padding:26px 0;transform:rotate(-1.2deg) scale(1.03);margin:30px 0 20px}
 .track{display:flex;width:max-content;will-change:transform;font:400 clamp(40px,6vw,92px)/1 var(--serif);letter-spacing:-.02em}
 .track span{display:flex;align-items:center;gap:.45em;padding-right:.45em;white-space:nowrap}
 .track span:nth-child(even){font-style:italic;color:transparent;-webkit-text-stroke:1px var(--paper)}
@@ -224,3 +224,4 @@ h2{font:400 clamp(44px,7vw,120px)/.92 var(--serif);letter-spacing:-.03em}
 }
 .hero-foot{flex-direction:column;align-items:flex-start;max-width:min(46vw,640px);gap:22px}
 @media (max-width:900px){.hero-foot{max-width:none}}
+.sides-sec{padding-top:24px}

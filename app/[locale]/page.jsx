@@ -65,7 +65,7 @@ export default function Home({ params }) {
           </div>
         </div>
 
-        <section className="section">
+        <section className="section sides-sec">
           <span className="label" data-reveal>{t('sides.label')}</span>
           <div className="sides">
             {['learn', 'teach'].map((k, i) => (
