@@ -38,7 +38,6 @@
     "students": "{count} Lernende",
     "lessons": "{count} Lektionen",
     "buy": "Kaufen",
-    "view": "Kaufen",
     "items": {
       "calculus": { "t": "Analysis endlich verständlich", "d": "Grenzwerte, Ableitungen, Integrale — so erklärt, dass es klick macht." },
       "quantum":  { "t": "Quantenphysik ohne Angst", "d": "Vom Doppelspalt bis Schrödinger. Erst Intuition, dann Mathematik." },

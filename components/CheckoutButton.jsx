@@ -23,7 +23,7 @@ export default function CheckoutButton({ courseId }) {
   }
   return (
     <span className="cbuy">
-      <button className="pill" onClick={go} disabled={busy} data-cursor={t('courses.view')}>
+      <button className="pill" onClick={go} disabled={busy}>
         <span>{busy ? '…' : t('courses.buy')}</span><i>→</i>
       </button>
       {err && <small className="err">{t('error')}</small>}

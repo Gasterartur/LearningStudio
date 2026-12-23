@@ -37,14 +37,6 @@ export default function Experience() {
     const onMove = e => { mx = e.clientX; my = e.clientY; };
     addEventListener('mousemove', onMove);
     cleanups.push(() => removeEventListener('mousemove', onMove));
-    const onOver = e => {
-      if (!dot) return;
-      // Menu (.nav) keeps the plain dot; elsewhere interactive elements enlarge it.
-      const t = e.target.closest('.nav') ? null : e.target.closest('a,button,[data-cursor]');
-      dot.classList.toggle('big', !!t);
-      dot.dataset.label = t?.dataset.cursor || '';
-    };
-    if (fine) { addEventListener('mouseover', onOver); cleanups.push(() => removeEventListener('mouseover', onOver)); }
 
     // loop: cursor easing, parallax, marquee, manifesto
     const layers = [...document.querySelectorAll('[data-depth]')];

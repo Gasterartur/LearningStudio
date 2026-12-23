@@ -38,7 +38,6 @@
     "students": "{count} learners",
     "lessons": "{count} lessons",
     "buy": "Buy",
-    "view": "Buy",
     "items": {
       "calculus": { "t": "Calculus, finally clear", "d": "Limits, derivatives, integrals — taught so it finally clicks." },
       "quantum":  { "t": "Quantum physics without fear", "d": "From the double slit to Schrödinger. Intuition first, math second." },
