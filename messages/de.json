@@ -7,7 +7,11 @@
     "courses": "Kurse",
     "teach": "Lehren",
     "about": "Manifest",
-    "buy": "Jetzt lernen"
+    "buy": "Jetzt lernen",
+    "apply": "Kurs anbieten",
+    "menu": "Menü",
+    "open": "Menü öffnen",
+    "close": "Menü schließen"
   },
   "loader": "Wissen wird geladen",
   "hero": {

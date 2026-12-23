@@ -1,24 +1,6 @@
 import { useTranslations } from 'next-intl';
-import LocaleSwitcher from './LocaleSwitcher';
 
-// base: '' on the home page (pure #anchors, smooth scroll), '/de' etc. elsewhere.
-export function SiteHeader({ base = '' }) {
-  const t = useTranslations();
-  return (
-    <header className="nav">
-      <a className="logo" href={base ? base : '#top'}>Lumen<sup>®</sup></a>
-      <nav>
-        <a href={`${base}#courses`}>{t('nav.courses')}</a>
-        <a href={`${base}#teach`}>{t('nav.teach')}</a>
-        <a href={`${base}#manifesto`}>{t('nav.about')}</a>
-      </nav>
-      <div className="nav-r">
-        <LocaleSwitcher />
-        <a className="pill dark" href={`${base}#courses`}><span>{t('nav.buy')}</span><i>→</i></a>
-      </div>
-    </header>
-  );
-}
+export { default as SiteHeader } from './SiteHeader';
 
 export function SiteFooter({ base = '' }) {
   const t = useTranslations();
