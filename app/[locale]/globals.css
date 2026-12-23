@@ -56,12 +56,12 @@ em{font-style:italic;font-family:var(--serif)}
 .pill:disabled{opacity:.5}
 
 /* hero */
-.hero{position:relative;min-height:100svh;padding:120px 3vw 40px;display:grid;grid-template-rows:auto 1fr auto auto;overflow:hidden}
+.hero{position:relative;min-height:100svh;padding:104px 3vw 32px;display:grid;grid-template-rows:auto 1fr auto auto;overflow:hidden}
 .kicker{font:500 12px var(--sans);text-transform:uppercase;letter-spacing:.16em;color:var(--mut)}
-.hero-art{position:absolute;right:1vw;top:70px;width:min(54vw,820px);color:var(--ink)}
+.hero-art{position:absolute;right:1vw;top:76px;width:min(54vw,820px,calc((100svh - 96px) * .92));color:var(--ink)}
 .heroart{width:100%;height:auto;display:block;overflow:visible}
 .layer{will-change:transform}
-.hero-title{grid-row:3;position:relative;z-index:2;font:400 clamp(56px,10.5vw,190px)/.86 var(--serif);letter-spacing:-.035em;margin:40px 0 28px}
+.hero-title{grid-row:3;position:relative;z-index:2;font:400 clamp(56px,min(10.5vw,14svh),190px)/.86 var(--serif);letter-spacing:-.035em;margin:24px 0 24px}
 .hero-title em{color:var(--acc)}
 .mask{display:block;overflow:hidden;padding-bottom:.06em}
 .line{display:block;transform:translateY(110%) rotate(3deg);transform-origin:left bottom;transition:transform 1.3s var(--out);transition-delay:calc(var(--d) - var(--off))}
@@ -114,7 +114,7 @@ h2{font:400 clamp(44px,7vw,120px)/.92 var(--serif);letter-spacing:-.03em}
 .cbuy{display:flex;flex-direction:column;align-items:flex-end;gap:4px}
 .err{color:var(--acc)}
 .cprev{position:fixed;left:0;top:0;z-index:40;pointer-events:none;width:0;height:0}
-.cprev-in{position:absolute;left:30px;top:-110px;width:200px;height:240px;border-radius:14px;background:var(--acc);color:#fff;display:grid;place-items:center;font:400 130px/1 var(--serif);transform:scale(0) rotate(-8deg);transition:transform .5s var(--out)}
+.cprev-in{position:absolute;left:24px;top:-46px;width:78px;height:92px;border-radius:10px;background:var(--acc);color:#fff;display:grid;place-items:center;font:400 52px/1 var(--serif);transform:scale(0) rotate(-8deg);transition:transform .5s var(--out)}
 .cprev.on .cprev-in{transform:scale(1) rotate(4deg)}
 @media (pointer:coarse){.cprev{display:none}}
 
