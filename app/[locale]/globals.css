@@ -235,6 +235,9 @@ h2{font:400 clamp(44px,7vw,120px)/.92 var(--serif);letter-spacing:-.03em}
 .apply-form label{display:grid;gap:8px}.apply-form .full{grid-column:1/-1}
 .apply-form label>span{font:500 12px var(--sans);text-transform:uppercase;letter-spacing:.12em;color:var(--mut)}
 .apply-form input,.apply-form select,.apply-form textarea{font:400 24px var(--serif);color:var(--ink);background:transparent;border:0;border-bottom:1px solid var(--ink);padding:8px 0;outline:none;border-radius:0;resize:vertical;transition:border-color .3s}
+.apply-form ::placeholder{color:var(--mut);opacity:.55}
+.apply-form textarea[name=content]{font-size:20px;line-height:1.45}
+.apply-form .hint{font-size:12px;color:var(--mut)}
 .apply-form input:focus,.apply-form select:focus,.apply-form textarea:focus{border-color:var(--acc)}
 .apply-foot{display:flex;justify-content:flex-end;align-items:center;gap:16px}
 .apply-done{display:grid;gap:14px;justify-items:start;font:400 32px/1.15 var(--serif)}

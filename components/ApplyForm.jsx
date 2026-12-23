@@ -38,12 +38,17 @@ export default function ApplyForm({ disciplines }) {
     <form className="apply-form" onSubmit={submit} noValidate>
       <label><span>{t('apply.name')}</span><input name="name" required autoComplete="name" /></label>
       <label><span>{t('apply.email')}</span><input name="email" type="email" required autoComplete="email" /></label>
-      <label className="full"><span>{t('apply.discipline')}</span>
+      <label><span>{t('apply.discipline')}</span>
         <select name="discipline" defaultValue={disciplines[0].id}>
           {disciplines.map(d => <option key={d.id} value={d.id}>{t(`disciplines.${d.id}`)}</option>)}
         </select>
       </label>
-      <label className="full"><span>{t('apply.pitch')}</span><textarea name="pitch" rows="3" required /></label>
+      <label><span>{t('apply.topic')}</span><input name="topic" required maxLength={140} placeholder={t('apply.topicPh')} /></label>
+      <label className="full"><span>{t('apply.pitch')}</span><textarea name="pitch" rows="2" required maxLength={1000} /></label>
+      <label className="full"><span>{t('apply.content')}</span>
+        <textarea name="content" rows="5" required maxLength={4000} placeholder={t('apply.contentPh')} />
+        <small className="hint">{t('apply.contentHint')}</small>
+      </label>
       <div className="full apply-foot">
         {state === 'invalid' && <small className="err">{t('apply.invalid')}</small>}
         {state === 'error' && <small className="err">{t('error')}</small>}
