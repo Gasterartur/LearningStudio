@@ -1,35 +1,92 @@
 {
-  "meta": { "title": "Lumen Akademie — Lerne, was zählt", "description": "Fokussierte Online-Kurse in Mathematik, Physik, Musik, Persönlichkeitsentwicklung, Hypnose und Selbstbeherrschung." },
-  "nav": { "courses": "Kurse", "about": "Warum wir", "buy": "Jetzt lernen" },
+  "meta": { "title": "Lumen — Der Marktplatz für Wissen", "description": "Expertinnen und Experten veröffentlichen Kurse in Mathematik, Physik, Musik, Persönlichkeitsentwicklung, Hypnose und Selbstbeherrschung. Einmal kaufen, für immer behalten." },
+  "nav": { "courses": "Kurse", "teach": "Lehren", "about": "Manifest", "buy": "Jetzt lernen" },
+  "loader": "Wissen wird geladen",
   "hero": {
-    "kicker": "Online-Akademie · 2026",
-    "title": "Lerne die Sprache des Universums.",
-    "text": "Kurze, präzise Kurse in den Disziplinen, die bestimmen, wie du denkst, fühlst und handelst — von Gleichungen über Melodien bis zum Geist selbst.",
-    "cta": "Kurse entdecken",
-    "cta2": "So funktioniert's"
+    "kicker": "Der Marktplatz für Wissen — Seit 2026",
+    "lines": ["Lehre es.", "Lerne es.", "Meistere es."],
+    "text": "Expertinnen und Experten veröffentlichen Kurse in den Disziplinen, die bestimmen, wie wir denken, fühlen und handeln. Einmal kaufen, für immer behalten.",
+    "ctaLearn": "Kurs finden",
+    "ctaTeach": "Dozent werden"
   },
   "disciplines": { "math": "Mathematik", "physics": "Physik", "music": "Musik", "growth": "Persönliches Wachstum", "hypnosis": "Hypnose", "control": "Selbstbeherrschung" },
-  "courses": {
-    "title": "Wähle deine Disziplin",
-    "sub": "Einmal zahlen. Lebenslanger Zugang. 14 Tage Geld-zurück-Garantie.",
-    "buy": "Jetzt kaufen",
-    "lessons": "{count} Lektionen",
-    "items": {
-      "math": "Mathematik von Grund auf: Logik, Algebra, Analysis — so erklärt, dass es endlich klick macht.",
-      "physics": "Von Newton bis zu Quantenfeldern. Echtes Verständnis statt nur Formeln.",
-      "music": "Theorie, Harmonielehre und Gehörbildung. Musik sicher lesen, hören und schreiben.",
-      "growth": "Gewohnheiten, Fokus und Klarheit. Ein praktisches System, um der zu werden, der du sein willst.",
-      "hypnosis": "Wissenschaft und Praxis von Trance, Suggestion und tiefer Entspannung.",
-      "control": "Impulse, Stress und Aufmerksamkeit meistern. Ruhig unter Druck — auf Abruf."
+  "sides": {
+    "label": "(Zwei Seiten, eine Akademie)",
+    "learn": {
+      "tag": "Für Lernende",
+      "title": "Lerne von Menschen, die es leben.",
+      "points": ["Handverlesene Dozenten, von uns geprüft", "Einmal zahlen — lebenslanger Zugang", "14 Tage Geld-zurück-Garantie"],
+      "cta": "Kurse ansehen"
+    },
+    "teach": {
+      "tag": "Für Dozenten",
+      "title": "Mach aus Wissen Einkommen.",
+      "points": ["80 % jedes Verkaufs gehören dir", "Hosting, Zahlungen und MwSt. übernehmen wir", "Automatische Auszahlungen über Stripe"],
+      "cta": "Jetzt lehren"
     }
   },
-  "why": {
-    "title": "Warum Lumen",
-    "a": { "t": "Kompakt", "d": "Kein Füllmaterial. Jede Lektion zählt." },
-    "b": { "t": "Lebenslanger Zugang", "d": "Einmal zahlen, in deinem Tempo lernen — für immer." },
-    "c": { "t": "Garantiert", "d": "Nichts für dich? Volle Erstattung innerhalb von 14 Tagen." }
+  "manifesto": {
+    "label": "(Manifest)",
+    "text": "Jeder ist Experte in etwas und Anfänger in allem anderen. Lumen verbindet beides: Wer ein Handwerk beherrscht, teilt es — wer es lernen will, findet es. Eine klare Idee nach der anderen."
   },
-  "success": { "title": "Vielen Dank!", "text": "Deine Zahlung ist eingegangen. Die Zugangsdaten kommen in Kürze per E-Mail.", "demo": "Demo-Modus: Es wurde keine echte Zahlung ausgeführt.", "back": "Zurück zu den Kursen" },
+  "courses": {
+    "label": "(Katalog)",
+    "title": "Finde deine nächste Leidenschaft",
+    "sub": "Einmal zahlen. Lebenslanger Zugang. 14 Tage Geld-zurück-Garantie.",
+    "all": "Alle",
+    "by": "von {name}",
+    "students": "{count} Lernende",
+    "lessons": "{count} Lektionen",
+    "buy": "Kaufen",
+    "view": "Kaufen",
+    "items": {
+      "calculus": { "t": "Analysis endlich verständlich", "d": "Grenzwerte, Ableitungen, Integrale — so erklärt, dass es klick macht." },
+      "quantum":  { "t": "Quantenphysik ohne Angst", "d": "Vom Doppelspalt bis Schrödinger. Erst Intuition, dann Mathematik." },
+      "harmony":  { "t": "Harmonielehre & Gehörbildung", "d": "Akkorde hören, Progressionen verstehen, eigene schreiben." },
+      "habits":   { "t": "Gewohnheiten, die bleiben", "d": "Ein praktisches System für Fokus, Energie und Beständigkeit." },
+      "hypnosis": { "t": "Grundlagen der Hypnose", "d": "Wissenschaft und Praxis von Trance, Suggestion und Entspannung." },
+      "calm":     { "t": "Ruhe unter Druck", "d": "Impulse, Stress und Aufmerksamkeit meistern — auf Abruf." },
+      "piano":    { "t": "Klavier von null", "d": "Noten lesen, beidhändig spielen, erste Stücke vortragen." },
+      "geometry": { "t": "Die Schönheit der Geometrie", "d": "Von Euklid bis zu Fraktalen. Beweise, die man sieht." }
+    }
+  },
+  "steps": {
+    "label": "(Für Dozenten)",
+    "title": "Von der Idee zum Einkommen in drei Schritten.",
+    "items": [
+      { "t": "Bewerben", "d": "Erzähl uns, was du lehrst. Wir antworten innerhalb von 48 Stunden." },
+      { "t": "Veröffentlichen", "d": "Lade deine Lektionen hoch — wir helfen bei Struktur, Video und Preis." },
+      { "t": "Geld verdienen", "d": "Jeder Verkauf landet auf deinem Stripe-Konto. 80 % gehören dir." }
+    ]
+  },
+  "earn": {
+    "title": "Was könntest du verdienen?",
+    "price": "Kurspreis",
+    "students": "Neue Lernende pro Monat",
+    "result": "Deine monatliche Auszahlung",
+    "note": "Du behältst {share} % jedes Verkaufs. Hosting, Zahlungen und MwSt. übernehmen wir."
+  },
+  "apply": {
+    "label": "(Bewerbung)",
+    "title": "Lehre auf Lumen.",
+    "sub": "Teile, was du beherrschst, mit Menschen, die es lernen wollen.",
+    "name": "Dein Name",
+    "email": "E-Mail",
+    "discipline": "Disziplin",
+    "pitch": "Was würdest du lehren? (1–3 Sätze)",
+    "submit": "Bewerbung senden",
+    "sent": "Danke! Wir melden uns innerhalb von 48 Stunden.",
+    "demo": "Demo-Modus: Die Bewerbung wurde nicht gespeichert.",
+    "invalid": "Bitte alle Felder ausfüllen und eine gültige E-Mail angeben."
+  },
+  "why": {
+    "label": "(In Zahlen)",
+    "a": { "n": "80%", "t": "Für Dozenten", "d": "Der fairste Anteil im Online-Lernen." },
+    "b": { "n": "∞", "t": "Lebenslanger Zugang", "d": "Lernende zahlen einmal und behalten jeden Kurs." },
+    "c": { "n": "14", "t": "Tage Garantie", "d": "Nichts für dich? Volle Erstattung." }
+  },
+  "cta": { "title": "Auf welcher Seite stehst du?", "learn": "Ich will lernen", "teach": "Ich will lehren" },
+  "success": { "title": "Vielen Dank!", "text": "Deine Zahlung ist eingegangen. Die Zugangsdaten kommen in Kürze per E-Mail.", "teachTitle": "Willkommen an Bord!", "teachText": "Dein Auszahlungskonto ist eingerichtet. Wir melden uns wegen deines ersten Kurses.", "demo": "Demo-Modus: Es wurde keine echte Zahlung ausgeführt.", "back": "Zurück zu Lumen" },
   "footer": { "rights": "Alle Rechte vorbehalten.", "imprint": "Impressum", "privacy": "Datenschutz", "terms": "AGB" },
   "error": "Etwas ist schiefgelaufen. Bitte versuche es erneut."
 }

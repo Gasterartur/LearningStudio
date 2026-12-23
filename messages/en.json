@@ -1,35 +1,92 @@
 {
-  "meta": { "title": "Lumen Academy — Learn what matters", "description": "Focused online courses in mathematics, physics, music, personal growth, hypnosis and self-control." },
-  "nav": { "courses": "Courses", "about": "Why us", "buy": "Start learning" },
+  "meta": { "title": "Lumen — The marketplace for knowledge", "description": "Experts publish courses in mathematics, physics, music, personal growth, hypnosis and self-control. Learners buy once and keep them forever." },
+  "nav": { "courses": "Courses", "teach": "Teach", "about": "Manifesto", "buy": "Start learning" },
+  "loader": "Loading knowledge",
   "hero": {
-    "kicker": "Online academy · 2026",
-    "title": "Learn the language of the universe.",
-    "text": "Short, sharp courses in the disciplines that shape how you think, feel and perform — from equations to melodies to the mind itself.",
-    "cta": "Explore courses",
-    "cta2": "How it works"
+    "kicker": "The marketplace for knowledge — Est. 2026",
+    "lines": ["Teach it.", "Learn it.", "Master it."],
+    "text": "Experts publish courses in the disciplines that shape how we think, feel and perform. Learners buy once and keep them forever.",
+    "ctaLearn": "Find a course",
+    "ctaTeach": "Become an instructor"
   },
   "disciplines": { "math": "Mathematics", "physics": "Physics", "music": "Music", "growth": "Personal growth", "hypnosis": "Hypnosis", "control": "Self-control" },
-  "courses": {
-    "title": "Pick your discipline",
-    "sub": "One payment. Lifetime access. 14-day money-back guarantee.",
-    "buy": "Buy now",
-    "lessons": "{count} lessons",
-    "items": {
-      "math": "Mathematics from first principles: logic, algebra, calculus — taught so it finally clicks.",
-      "physics": "From Newton to quantum fields. Build real intuition, not just formulas.",
-      "music": "Theory, harmony and ear training. Read, hear and write music with confidence.",
-      "growth": "Habits, focus and clarity. A practical system for becoming who you want to be.",
-      "hypnosis": "The science and practice of trance, suggestion and deep relaxation.",
-      "control": "Master impulses, stress and attention. Calm under pressure, on demand."
+  "sides": {
+    "label": "(Two sides, one academy)",
+    "learn": {
+      "tag": "For learners",
+      "title": "Learn from people who live it.",
+      "points": ["Hand-picked instructors, reviewed by us", "Pay once — lifetime access", "14-day money-back guarantee"],
+      "cta": "Browse courses"
+    },
+    "teach": {
+      "tag": "For instructors",
+      "title": "Turn your knowledge into income.",
+      "points": ["Keep 80% of every sale", "We handle hosting, payments and VAT", "Automatic payouts via Stripe"],
+      "cta": "Start teaching"
     }
   },
-  "why": {
-    "title": "Why Lumen",
-    "a": { "t": "Concise", "d": "No filler. Every lesson earns its minutes." },
-    "b": { "t": "Lifetime access", "d": "Pay once, learn at your pace, forever." },
-    "c": { "t": "Guaranteed", "d": "Not for you? Full refund within 14 days." }
+  "manifesto": {
+    "label": "(Manifesto)",
+    "text": "Everyone is an expert in something and a beginner in everything else. Lumen connects the two: people who master a craft share it, people who want it find it — one clear idea at a time."
   },
-  "success": { "title": "Thank you!", "text": "Your payment was received. Access details are on their way to your inbox.", "demo": "Demo mode: no real payment was made.", "back": "Back to courses" },
+  "courses": {
+    "label": "(Catalog)",
+    "title": "Find your next obsession",
+    "sub": "One payment. Lifetime access. 14-day money-back guarantee.",
+    "all": "All",
+    "by": "by {name}",
+    "students": "{count} learners",
+    "lessons": "{count} lessons",
+    "buy": "Buy",
+    "view": "Buy",
+    "items": {
+      "calculus": { "t": "Calculus, finally clear", "d": "Limits, derivatives, integrals — taught so it finally clicks." },
+      "quantum":  { "t": "Quantum physics without fear", "d": "From the double slit to Schrödinger. Intuition first, math second." },
+      "harmony":  { "t": "Harmony & ear training", "d": "Hear chords, understand progressions, write your own." },
+      "habits":   { "t": "Habits that stick", "d": "A practical system for focus, energy and consistency." },
+      "hypnosis": { "t": "Foundations of hypnosis", "d": "The science and practice of trance, suggestion and relaxation." },
+      "calm":     { "t": "Calm under pressure", "d": "Master impulses, stress and attention — on demand." },
+      "piano":    { "t": "Piano from zero", "d": "Read notes, play with both hands, perform your first pieces." },
+      "geometry": { "t": "The beauty of geometry", "d": "Euclid to fractals. Proofs you can see." }
+    }
+  },
+  "steps": {
+    "label": "(For instructors)",
+    "title": "From idea to income in three steps.",
+    "items": [
+      { "t": "Apply", "d": "Tell us what you teach. We reply within 48 hours." },
+      { "t": "Publish", "d": "Upload your lessons — we help with structure, video and pricing." },
+      { "t": "Get paid", "d": "Every sale lands in your Stripe account. 80% is yours." }
+    ]
+  },
+  "earn": {
+    "title": "What could you earn?",
+    "price": "Course price",
+    "students": "New learners per month",
+    "result": "Your monthly payout",
+    "note": "You keep {share}% of every sale. Hosting, payments and VAT are on us."
+  },
+  "apply": {
+    "label": "(Apply)",
+    "title": "Teach on Lumen.",
+    "sub": "Share what you master with people who want to learn it.",
+    "name": "Your name",
+    "email": "Email",
+    "discipline": "Discipline",
+    "pitch": "What would you teach? (1–3 sentences)",
+    "submit": "Send application",
+    "sent": "Thank you! We'll get back to you within 48 hours.",
+    "demo": "Demo mode: the application was not stored.",
+    "invalid": "Please fill in all fields with a valid email."
+  },
+  "why": {
+    "label": "(In numbers)",
+    "a": { "n": "80%", "t": "For instructors", "d": "The fairest share in online education." },
+    "b": { "n": "∞", "t": "Lifetime access", "d": "Learners pay once and keep every course." },
+    "c": { "n": "14", "t": "Days guarantee", "d": "Not for you? Full refund, no questions." }
+  },
+  "cta": { "title": "Which side are you on?", "learn": "I want to learn", "teach": "I want to teach" },
+  "success": { "title": "Thank you!", "text": "Your payment was received. Access details are on their way to your inbox.", "teachTitle": "Welcome aboard!", "teachText": "Your payout account is set up. We'll be in touch about your first course.", "demo": "Demo mode: no real payment was made.", "back": "Back to Lumen" },
   "footer": { "rights": "All rights reserved.", "imprint": "Imprint", "privacy": "Privacy", "terms": "Terms" },
   "error": "Something went wrong. Please try again."
 }

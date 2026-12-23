@@ -22,9 +22,11 @@ export default function CheckoutButton({ courseId }) {
     } catch { setErr(true); setBusy(false); }
   }
   return (
-    <>
-      <button className="btn" onClick={go} disabled={busy}>{busy ? '…' : t('courses.buy')}</button>
-      {err && <p className="err">{t('error')}</p>}
-    </>
+    <span className="cbuy">
+      <button className="pill" onClick={go} disabled={busy} data-cursor={t('courses.view')}>
+        <span>{busy ? '…' : t('courses.buy')}</span><i>→</i>
+      </button>
+      {err && <small className="err">{t('error')}</small>}
+    </span>
   );
 }

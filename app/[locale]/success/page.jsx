@@ -8,12 +8,14 @@ export default function Success({ params, searchParams }) {
   const sp = use(searchParams);
   setRequestLocale(locale);
   const t = useTranslations('success');
+  const teach = sp.type === 'teach';
   return (
     <main className="done">
-      <h1>{t('title')}</h1>
-      <p>{t('text')}</p>
+      <span className="done-sym">✓</span>
+      <h1>{teach ? t('teachTitle') : t('title')}</h1>
+      <p>{teach ? t('teachText') : t('text')}</p>
       {sp.demo && <p className="demo">{t('demo')}</p>}
-      <Link className="btn" href="/">{t('back')}</Link>
+      <Link className="pill dark" href="/"><span>{t('back')}</span><i>←</i></Link>
     </main>
   );
 }
